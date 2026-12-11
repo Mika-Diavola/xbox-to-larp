@@ -56,9 +56,7 @@ You can download the script directly without cloning the repository.
 **Windows — PowerShell**
 
 ```powershell
-Invoke-WebRequest `
-  -Uri "https://raw.githubusercontent.com/Mika-Diavola/xbox-to-larp/main/xbox_to_larp.py" `
-  -OutFile "xbox_to_larp.py"
+$d = "$env:USERPROFILE\xbox-to-larp"; New-Item -ItemType Directory -Force -Path $d | Out-Null; $f = "$d\xbox_to_larp.py"; Invoke-WebRequest -Uri "https://raw.githubusercontent.com/Mika-Diavola/xbox-to-larp/main/xbox_to_larp.py" -OutFile $f; Get-Item $f
 ```
 
 **Linux — Terminal**
