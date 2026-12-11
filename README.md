@@ -69,7 +69,7 @@ curl -fsSL https://raw.githubusercontent.com/Mika-Diavola/xbox-to-larp/main/xbox
 
 Use [xbox-cloud-save-downloader](https://github.com/ardax12/xbox-cloud-save-downloader) to authenticate and export your GTA VI cloud saves.
 
-The converter expects the exported data in a ZIP archive containing the `inspection_report.json` and associated extracted save atoms.
+The converter expects the exported data in a ZIP archive containing the `inspection_report.json` and associated extracted save atoms. Simply turn your exported Folder Structure into a .zip by using Right Click -> Send to -> Compressed (zipped) folder.
 
 For example:
 
