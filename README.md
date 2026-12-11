@@ -32,7 +32,7 @@ irm https://raw.githubusercontent.com/Mika-Diavola/xbox-to-larp/main/xbox_to_lar
 Open a **Terminal** and run:
 ```bash
 curl -fsSL https://raw.githubusercontent.com/Mika-Diavola/xbox-to-larp/main/xbox_to_larp.py -o xbox_to_larp.py && (python3 xbox_to_larp.py --help || (sudo apt-get update && sudo apt-get install -y python3 && python3 xbox_to_larp.py --help))
-
+```
 ---
 
 ## Step-by-Step Save Conversion Guide
