@@ -34,7 +34,6 @@ Open a **Terminal** and run:
 curl -fsSL https://raw.githubusercontent.com/Mika-Diavola/xbox-to-larp/main/xbox_to_larp.py -o xbox_to_larp.py && (python3 xbox_to_larp.py --help || (sudo apt-get update && sudo apt-get install -y python3 && python3 xbox_to_larp.py --help))
 ```
 
-*(Replace `Mika-Diavola/xbox-to-larp` with your actual GitHub repository path.)*
 
 ---
 
