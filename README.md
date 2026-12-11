@@ -25,16 +25,16 @@ If you have never used Python or Git before, run the single command below for yo
 ### Windows (PowerShell)
 Open **PowerShell** and run:
 ```powershell
-irm https://raw.githubusercontent.com/YOUR_USERNAME/xbox-to-larp/main/xbox_to_larp.py -OutFile xbox_to_larp.py; if (Get-Command python -ErrorAction SilentlyContinue) { python xbox_to_larp.py --help } elseif (Get-Command winget -ErrorAction SilentlyContinue) { winget install -e --id Python.Python.3.12 --silent --accept-package-agreements --accept-source-agreements; refreshenv; python xbox_to_larp.py --help } else { Write-Host "Install Python 3.12 from https://www.python.org/downloads/ and re-run." }
+irm https://raw.githubusercontent.com/Mika-Diavola/xbox-to-larp/main/xbox_to_larp.py -OutFile xbox_to_larp.py; if (Get-Command python -ErrorAction SilentlyContinue) { python xbox_to_larp.py --help } elseif (Get-Command winget -ErrorAction SilentlyContinue) { winget install -e --id Python.Python.3.12 --silent --accept-package-agreements --accept-source-agreements; refreshenv; python xbox_to_larp.py --help } else { Write-Host "Install Python 3.12 from https://www.python.org/downloads/ and re-run." }
 ```
 
 ### Linux (Bash)
 Open a **Terminal** and run:
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/xbox-to-larp/main/xbox_to_larp.py -o xbox_to_larp.py && (python3 xbox_to_larp.py --help || (sudo apt-get update && sudo apt-get install -y python3 && python3 xbox_to_larp.py --help))
+curl -fsSL https://raw.githubusercontent.com/Mika-Diavola/xbox-to-larp/main/xbox_to_larp.py -o xbox_to_larp.py && (python3 xbox_to_larp.py --help || (sudo apt-get update && sudo apt-get install -y python3 && python3 xbox_to_larp.py --help))
 ```
 
-*(Replace `YOUR_USERNAME/xbox-to-larp` with your actual GitHub repository path.)*
+*(Replace `Mika-Diavola/xbox-to-larp` with your actual GitHub repository path.)*
 
 ---
 
@@ -71,7 +71,7 @@ Because the script uses only the Python standard library, you can bundle it into
 
 ### Build on Windows (PowerShell)
 ```powershell
-git clone https://github.com/YOUR_USERNAME/xbox-to-larp.git
+git clone https://github.com/Mika-Diavola/xbox-to-larp.git
 cd xbox-to-larp
 pip install --upgrade pip pyinstaller
 pyinstaller --onefile --clean --name xbox-to-larp xbox_to_larp.py
@@ -80,7 +80,7 @@ Your standalone binary will be located at `dist\xbox-to-larp.exe`.
 
 ### Build on Linux (Bash)
 ```bash
-git clone https://github.com/YOUR_USERNAME/xbox-to-larp.git
+git clone https://github.com/Mika-Diavola/xbox-to-larp.git
 cd xbox-to-larp
 python3 -m pip install --user --upgrade pip pyinstaller
 pyinstaller --onefile --clean --name xbox-to-larp xbox_to_larp.py
