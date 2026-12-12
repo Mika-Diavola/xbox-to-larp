@@ -27,7 +27,7 @@
 
 **Xbox-to-Larp** is an all-in-one desktop application that connects directly to Xbox Live, downloads your Xbox Connected Storage cloud saves, backs up your local **LarpCity / VIctory** save directory, and imports your Grand Theft Auto VI save data into the local PC save structure.
 
-It bridges the gap between Xbox Connected Storage and LarpCity / VIctory's local Connected Storage implementation—no separate CLI exporter or manual ZIP packaging required.
+It bridges the gap between Xbox Connected Storage and LarpCity / VIctory's local Connected Storage implementation—no separate CLI exporter required.
 
 ## Features
 
