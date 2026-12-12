@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  An all-in-one desktop save manager &amp; importer for Grand Theft Auto VI and LarpCity / VIctory based PC Ports for GTA VI. 
+  An all-in-one desktop save manager &amp; importer for Grand Theft Auto VI and LarpCity / VIctory based PC Ports. 
 </p>
 
 <p align="center">
