@@ -55,7 +55,7 @@ Windows users do **not** need Python or any external libraries installed.
 1. Download **`XboxToLarp.exe`** from the [Releases](https://github.com/Mika-Diavola/xbox-to-larp/releases) page and place it in its own folder (downloaded saves and backups will be stored in `./saves` and `./backups` next to the app).
 2. Double-click **`XboxToLarp.exe`** to launch the application.
 
-### Linux (`XboxtolLarp.py`)
+### Linux (`XboxtoLarp.py`)
 
 Linux users can run **`XboxtoLarp.py`** directly with Python.
 
