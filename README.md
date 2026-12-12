@@ -33,7 +33,7 @@ It bridges the gap between Xbox Connected Storage and LarpCity / VIctory's local
 
 - **All-in-one desktop GUI:** Sign in to Xbox Live, browse your play history, download cloud saves, back up local saves, and import into LarpCity / VIctory from a single window.
 - **Standalone Windows executable:** Windows users can simply download and run `XboxToLarp.exe` with no Python installation required.
-- **Cross-platform Linux support:** Linux users can run `xbox_to_larp.py` directly using Python 3.10+.
+- **Cross-platform Linux support:** Linux users can run `XboxtoLarp.py` directly using Python 3.10+.
 - **Built-in Xbox Live pairing:** Authenticates via Microsoft OAuth Device Code flow (`microsoft.com/link`) with ECDSA P-256 Proof-of-Possession signing and session caching.
 - **One-click save backup & smart import:** Validates your local `7952987A` save structure, creates timestamped backups into `./backups`, and injects `Save Game Data` and `Save Game Header` atoms cleanly.
 - **Container & manifest aware:** Reuses existing LarpCity / VIctory container directories and atom ordering when present, or generates a compatible Connected Storage `manifest` automatically.
@@ -55,9 +55,9 @@ Windows users do **not** need Python or any external libraries installed.
 1. Download **`XboxToLarp.exe`** from the [Releases](https://github.com/Mika-Diavola/xbox-to-larp/releases) page and place it in its own folder (downloaded saves and backups will be stored in `./saves` and `./backups` next to the app).
 2. Double-click **`XboxToLarp.exe`** to launch the application.
 
-### Linux (`xbox_to_larp.py`)
+### Linux (`XboxtolLarp.py`)
 
-Linux users can run **`xbox_to_larp.py`** directly with Python.
+Linux users can run **`XboxtoLarp.py`** directly with Python.
 
 #### Requirements
 
@@ -66,14 +66,14 @@ Linux users can run **`xbox_to_larp.py`** directly with Python.
 - **`cryptography`** (required for Xbox Live Proof-of-Possession signing)
 - **`pillow`** (optional, enables frosted-glass blur and custom background images)
 
-#### 1. Install dependencies & download `xbox_to_larp.py`
+#### 1. Install dependencies & download `XboxtoLarp.py`
 
 **Debian / Ubuntu**
 
 ```bash
 sudo apt update && sudo apt install -y python3 python3-tk python3-venv curl
 mkdir -p ~/xbox-to-larp && cd ~/xbox-to-larp
-curl -fsSL https://raw.githubusercontent.com/Mika-Diavola/xbox-to-larp/main/xbox_to_larp.py -o xbox_to_larp.py
+curl -fsSL https://raw.githubusercontent.com/Mika-Diavola/xbox-to-larp/main/XboxtoLarp.py -o XboxtoLarp.py
 python3 -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip cryptography pillow
@@ -84,7 +84,7 @@ pip install --upgrade pip cryptography pillow
 ```bash
 sudo dnf install -y python3 python3-tkinter curl
 mkdir -p ~/xbox-to-larp && cd ~/xbox-to-larp
-curl -fsSL https://raw.githubusercontent.com/Mika-Diavola/xbox-to-larp/main/xbox_to_larp.py -o xbox_to_larp.py
+curl -fsSL https://raw.githubusercontent.com/Mika-Diavola/xbox-to-larp/main/XboxtoLarp.py -o XboxtoLarp.py
 python3 -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip cryptography pillow
@@ -95,7 +95,7 @@ pip install --upgrade pip cryptography pillow
 ```bash
 sudo pacman -S --needed python tk curl
 mkdir -p ~/xbox-to-larp && cd ~/xbox-to-larp
-curl -fsSL https://raw.githubusercontent.com/Mika-Diavola/xbox-to-larp/main/xbox_to_larp.py -o xbox_to_larp.py
+curl -fsSL https://raw.githubusercontent.com/Mika-Diavola/xbox-to-larp/main/Xboxtolarp.py -o XboxtoLarp.py
 python3 -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip cryptography pillow
@@ -104,7 +104,7 @@ pip install --upgrade pip cryptography pillow
 #### 2. Launch the application
 
 ```bash
-python3 xbox_to_larp.py
+python3 XboxtoLarp.py
 ```
 
 ---
@@ -127,7 +127,7 @@ python3 xbox_to_larp.py
 
 ## How It Works
 
-1. **OAuth Device Code & Proof-of-Possession:** Authenticates via `login.live.com` (`service::user.auth.xboxlive.com::MBI_SSL`), generates a local ECDSA P-256 keypair, signs device and XSTS requests with `Signature` headers, and caches tokens locally in `~/.xbox_to_larp_session.json`.
+1. **OAuth Device Code & Proof-of-Possession:** Authenticates via `login.live.com` (`service::user.auth.xboxlive.com::MBI_SSL`), generates a local ECDSA P-256 keypair, signs device and XSTS requests with `Signature` headers, and caches tokens locally in `~/.XboxtoLarp_session.json`.
 2. **Xbox Connected Storage Retrieval:** Queries `titlestorage.xboxlive.com` for Title ID `2035456122` / SCID `00000000-0000-0000-0000-00007952987a`, enumerates all container manifests, and downloads every binary save atom (`Save Game Data`, `Save Game Header`, etc.).
 3. **LarpCity / VIctory Injection:** Maps downloaded containers into `saves/0009000000000001/00000000-0000-0000-0000-00007952987a/<Container>~<Hash>/v<N>/`, preserving existing manifest atom slot indices or generating a valid binary `manifest` automatically.
 
@@ -139,7 +139,7 @@ To compile a standalone single-file executable yourself using **PyInstaller**:
 
 ```bash
 pip install pyinstaller cryptography pillow
-pyinstaller --onefile --windowed --name XboxToLarp --hidden-import=PIL._tkinter_finder xbox_to_larp.py
+pyinstaller --onefile --windowed --name XboxToLarp --hidden-import=PIL._tkinter_finder XboxtoLarp.py
 ```
 
 The compiled binary will be output to `dist/XboxToLarp.exe` (Windows) or `dist/XboxToLarp` (Linux).
