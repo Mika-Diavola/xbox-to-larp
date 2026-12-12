@@ -32,7 +32,7 @@ It bridges the gap between Xbox Connected Storage and LarpCity / VIctory's local
 ## Features
 
 - **All-in-one desktop GUI:** Sign in to Xbox Live, browse your play history, download cloud saves, back up local saves, and import into LarpCity / VIctory from a single window.
-- **Standalone Windows executable:** Windows users can simply download and run `XboxToLarp.exe` with no Python installation required.
+- **Standalone Windows executable:** Windows users can simply download and run `XboxtoLarp.exe` with no Python installation required.
 - **Cross-platform Linux support:** Linux users can run `XboxtoLarp.py` directly using Python 3.10+.
 - **Built-in Xbox Live pairing:** Authenticates via Microsoft OAuth Device Code flow (`microsoft.com/link`) with ECDSA P-256 Proof-of-Possession signing and session caching.
 - **One-click save backup & smart import:** Validates your local `7952987A` save structure, creates timestamped backups into `./backups`, and injects `Save Game Data` and `Save Game Header` atoms cleanly.
@@ -48,12 +48,12 @@ It bridges the gap between Xbox Connected Storage and LarpCity / VIctory's local
 
 ## Getting Started
 
-### Windows (`XboxToLarp.exe`)
+### Windows (`XboxtoLarp.exe`)
 
 Windows users do **not** need Python or any external libraries installed.
 
-1. Download **`XboxToLarp.exe`** from the [Releases](https://github.com/Mika-Diavola/xbox-to-larp/releases) page and place it in its own folder (downloaded saves and backups will be stored in `./saves` and `./backups` next to the app).
-2. Double-click **`XboxToLarp.exe`** to launch the application.
+1. Download **`XboxtoLarp.exe`** from the [Releases](https://github.com/Mika-Diavola/xbox-to-larp/releases) page and place it in its own folder (downloaded saves and backups will be stored in `./saves` and `./backups` next to the app).
+2. Double-click **`XboxtoLarp.exe`** to launch the application.
 
 ### Linux (`XboxtoLarp.py`)
 
@@ -142,4 +142,4 @@ pip install pyinstaller cryptography pillow
 pyinstaller --onefile --windowed --name XboxToLarp --hidden-import=PIL._tkinter_finder XboxtoLarp.py
 ```
 
-The compiled binary will be output to `dist/XboxToLarp.exe` (Windows) or `dist/XboxToLarp` (Linux).
+The compiled binary will be output to `dist/XboxtoLarp.exe` (Windows) or `dist/XboxtoLarp` (Linux).
