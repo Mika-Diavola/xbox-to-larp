@@ -42,8 +42,8 @@ It bridges the gap between Xbox Connected Storage and LarpCity / VIctory's local
 ## Showcase
 
 <p align="center">
-  <img src="assets/showcase1.jpeg" alt="Xbox-to-Larp Cloud Saves tab showing Xbox Live pairing and cloud games list" width="49%">
-  <img src="assets/showcase2.jpeg" alt="Xbox-to-Larp Import GTA VI Save tab and activity log" width="49%">
+  <img src="assets/showcase1.png" alt="Xbox-to-Larp Cloud Saves tab showing Xbox Live pairing and cloud games list" width="49%">
+  <img src="assets/showcase2.png" alt="Xbox-to-Larp Import GTA VI Save tab and activity log" width="49%">
 </p>
 
 ## Getting Started
